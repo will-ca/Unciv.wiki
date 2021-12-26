@@ -20,18 +20,18 @@ Each unit can have the following attributes:
 | rangedStrength | Integer (≥0) | defaults to 0 | The ranged attack strength of the unit. If omitted, the unit cannot ranged attack |
 | range | Integer (≥0) | defaults to 2 | The default range from which ranged attacks can be preformed |
 | interceptRange | Integer (≥0) | defaults to 0 | Air units attacking within in this range will be intercepted |
-| requiredTech | String | defaults to none | The tech required to build this unit. Must be in [Techs.json](./Civilization-related-JSON-files.md#techsjson) |
-| obsoleteTech | String | defaults to none | After researching this tech, the unit can no longer be build. Must be in [Techs.json](./Civilization-related-JSON-files.md#techsjson) |
-| requiredResource | String | defaults to none | Resource that is consumed by building this unit. Must be in [TileResources.json](./Map-related-JSON-files.md#tileresourcesjson) |
+| requiredTech | String | defaults to none | The tech required to build this unit. Must be in [Techs.json](./Civilization-related-JSON-files#techsjson) |
+| obsoleteTech | String | defaults to none | After researching this tech, the unit can no longer be build. Must be in [Techs.json](./Civilization-related-JSON-files#techsjson) |
+| requiredResource | String | defaults to none | Resource that is consumed by building this unit. Must be in [TileResources.json](./Map-related-JSON-files#tileresourcesjson) |
 | upgradesTo | String | defaults to none | Unit that this unit can upgrade to when it is available. Must be in [Units.json](#unitsjson) |
 | replaces | String | defaults to none | If this unit is unique to a nation, this is the unit it replaces. Must be in [Units.json](#unitsjson) |
-| uniqueTo | String | defaults to none | The nation that this unit is unique to. Must be in [Nations.json](./Civilization-related-JSON-files.md#nationsjson) |
+| uniqueTo | String | defaults to none | The nation that this unit is unique to. Must be in [Nations.json](./Civilization-related-JSON-files#nationsjson) |
 | hurryCostModifier | Integer | defaults to 0 | If this unit is bought for gold/faith, it's price is increased by so much percent |
 | promotions | List of Strings | defaults to none | A list of all the promotions the unit automatically receives upon being built. Each promotion must be in [UnitPromotions.json](#unitpromotionsjson) |
-| uniques | List of Strings | defaults to none | A list of the unique abilities this unit has. A list of almost all uniques can be found [here](./Uniques.md#unit-uniques) |
+| uniques | List of Strings | defaults to none | A list of the unique abilities this unit has. A list of almost all uniques can be found [here](./Uniques#unit-uniques) |
 | replacementTextForUniques | String | defaults to none | If provided, this will be displayed instead of the list of uniques. Can be used for better formatting. |
 | attackSound | String | defaults to none | The sound that is to be played when this unit attacks. For possible values, see [sounds](#Sounds)
-| civilopediaText | List | Default empty | see [civilopediaText chapter](./Miscellaneous-JSON-files.md#civilopedia-text) |
+| civilopediaText | List | Default empty | see [civilopediaText chapter](./Miscellaneous-JSON-files#civilopedia-text) |
 
 
 ## UnitPromotions.json
@@ -50,8 +50,8 @@ Each promotion can have the following properties:
 | prerequisites | List | Default empty | Prerequisite promotions |
 | effect | String | Default empty | Deprecated, use uniques instead |
 | unitTypes | List | Default empty | The unit types for which this promotion applies as specified in [UnitTypes.json](#unittypesjson) |
-| uniques | List | Default empty | List of effects, [see here](./Uniques.md#unit-uniques) |
-| civilopediaText | List | Default empty | see [civilopediaText chapter](./Miscellaneous-JSON-files.md#civilopedia-text) |
+| uniques | List | Default empty | List of effects, [see here](./Uniques#unit-uniques) |
+| civilopediaText | List | Default empty | see [civilopediaText chapter](./Miscellaneous-JSON-files#civilopedia-text) |
 
 
 ## UnitTypes.json
@@ -64,7 +64,7 @@ Civilian, Melee, Ranged, Scout, Mounted, Armor, Siege, WaterCivilian, WaterMelee
 | --------- | ---- | -------- | ----- |
 | name | String | required | The name of the unit type |
 | movementType | String | required | The domain through which the unit moves. Allowed values: "Water", "Land", "Air" |
-| uniques | List of String | defaults to none | A list of the unique abilities every unit of this type has. A list of almost all uniques can be found [here](./Uniques.md#unit-uniques) |
+| uniques | List of String | defaults to none | A list of the unique abilities every unit of this type has. A list of almost all uniques can be found [here](./Uniques#unit-uniques) |
 
 
 ## Sounds

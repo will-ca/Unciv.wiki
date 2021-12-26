@@ -921,19 +921,19 @@ Some of the terrain uniques have gameplay effect, others are used only for map g
 
 "Rare feature"
 
-"Always Fertility [amount] for Map Generation" - see [Regions](./Regions.md)
+"Always Fertility [amount] for Map Generation" - see [Regions](./Regions)
 
-"[amount] to Fertility for Map Generation" - see [Regions](./Regions.md)
+"[amount] to Fertility for Map Generation" - see [Regions](./Regions)
 
-"A Region is formed with at least [amount]% [simpleTerrain] tiles, with priority [amount]" - see [Regions](./Regions.md)
+"A Region is formed with at least [amount]% [simpleTerrain] tiles, with priority [amount]" - see [Regions](./Regions)
 
-"A Region is formed with at least [amount]% [simpleTerrain] tiles and [simpleTerrain] tiles, with priority [amount]" - see [Regions](./Regions.md)
+"A Region is formed with at least [amount]% [simpleTerrain] tiles and [simpleTerrain] tiles, with priority [amount]" - see [Regions](./Regions)
 
-"A Region can not contain more [simpleTerrain] tiles than [simpleTerrain] tiles" - see [Regions](./Regions.md)
+"A Region can not contain more [simpleTerrain] tiles than [simpleTerrain] tiles" - see [Regions](./Regions)
 
-"Base Terrain on this tile is not counted for Region determination" - see [Regions](./Regions.md)
+"Base Terrain on this tile is not counted for Region determination" - see [Regions](./Regions)
 
-"Considered [terrainQuality] when determining start locations" - see [Regions](./Regions.md)
+"Considered [terrainQuality] when determining start locations" - see [Regions](./Regions)
 
 
 # Resource Uniques
@@ -946,7 +946,7 @@ Some of the terrain uniques have gameplay effect, others are used only for map g
 
 
 # ModOptions Uniques
-These are valid only in a [ModOptions.json](./Miscellaneous-JSON-files.md#modoptionsjson) file.
+These are valid only in a [ModOptions.json](./Miscellaneous-JSON-files#modoptionsjson) file.
 
 |unique|comment|
 |------|-------|

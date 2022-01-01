@@ -3,6 +3,7 @@ Welcome to the Unciv wiki!
 ???
 ………
 ///
+S.
 
 If you're a developer, you'll probably want to start at the [Getting Started](./Getting-Started) page!
 
